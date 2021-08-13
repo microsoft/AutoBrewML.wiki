@@ -23,22 +23,22 @@ The AcceleratedML framework tries to solve this problem at scale as well as simp
 
 ## Framework Components
 1.	[Exploratory Data Analysis](https://github.com/microsoft/AcceleratedML/wiki/Exploratory-Data-Analysis-(EDA))
-2.	[Data Sampling](#data-sampling) 
+2.	[Data Sampling](https://github.com/microsoft/AcceleratedML/wiki/Data-Sampling) 
     1. Random Sampling
     2. Stratified Sampling
     3. Systematic Sampling
     4. Cluster Sampling (with SMOTE)
-3.	[Data Cleansing](#data-cleansing)
-4.	[Anomaly Detection](#anomaly-detection)
-5.	[Feature Selection](#feature-selection)
-6.	[Azure Auto ML Trigger](#azure-auto-ml-trigger)
+3.	[Data Cleansing](https://github.com/microsoft/AcceleratedML/wiki/Data-Cleanser)
+4.	[Anomaly Detection](https://github.com/microsoft/AcceleratedML/wiki/Anomaly-Detection)
+5.	[Feature Selection](https://github.com/microsoft/AcceleratedML/wiki/Feature-Selection)
+6.	[Azure Auto ML Trigger](https://github.com/microsoft/AcceleratedML/wiki/Azure-Auto-ML-Trigger)
     (*Azure Component encapsulated with all cofigs and parameters)
-7.	[Responsible AI Guidelines](#responsible-ai-guidelines) 
+7.	[Responsible AI Guidelines](https://github.com/microsoft/AcceleratedML/wiki/Responsible-AI-Guidelines) 
     1. Error Analysis
     2. Model Interpretation and Exploration
     3. Fairlearn to detect Fairness of the data and model 
     4. Identify & Remove Biasness in data
     5. SmartNoise to maintain PII data secrecy
-8.	[Telemetry & DevOps Integration for Pipelining](#telemetry-and-devops-integration-for-pipelining)
+8.	[Telemetry & DevOps Integration for Pipelining](https://github.com/microsoft/AcceleratedML/wiki/Telemetry-&-DevOps-Integration-for-Pipelining)
 
 ![](https://github.com/microsoft/AcceleratedML/blob/534985007b932e38985d9c44e5de951a3cfe1768/Resources/Pipeline.png)
