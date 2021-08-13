@@ -22,7 +22,7 @@ The AcceleratedML framework tries to solve this problem at scale as well as simp
 2. AMLMasterNotebook- Trigger: Function calls in order to perform a pipeline of tasks. 
 
 ## Framework Components
-1.	[Exploratory Data Analysis](#exploratory-data-analysis)
+1.	[Exploratory Data Analysis](https://github.com/microsoft/AcceleratedML/wiki/Exploratory-Data-Analysis-(EDA))
 2.	[Data Sampling](#data-sampling) 
     1. Random Sampling
     2. Stratified Sampling
