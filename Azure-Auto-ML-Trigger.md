@@ -1,5 +1,3 @@
-# Azure Auto ML Trigger 
-<br/>
 During training, Azure Machine Learning creates several pipelines in parallel that try different algorithms and parameters for you. The service iterates through ML algorithms paired with feature selections, where each iteration produces a model with a training score. The higher the score, the better the model is considered to "fit" your data. It will stop once it hits the exit criteria defined in the experiment. The function ‘AutoMLFunc’ encompasses all the features of this as explained below.
 <br/>
 Using Azure Machine Learning, you can design and run your automated ML training experiments with these steps:
