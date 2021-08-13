@@ -41,3 +41,5 @@ MinMax scaler transforms features by scaling each feature to a given range on th
 <br/>X_std = (X - X.min(axis=0)) / (X.max(axis=0) - X.min(axis=0))
 <br/>X_scaled = X_std * (max - min) + min
 <br/>where min, max = feature_range.
+
+![](https://github.com/microsoft/AcceleratedML/blob/e02bbbe4f5d036607de5d1a494f872960f2f1fba/Resources/Cleansing.png)
