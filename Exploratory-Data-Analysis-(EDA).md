@@ -7,4 +7,5 @@ Exploratory Data Analysis refers to the critical process of performing initial i
 We can get visualisations of Data distribution, frequency counts and comparisons to evaluate data trends, biasness, imbalance etc as well. 
 
 ![](https://github.com/microsoft/AcceleratedML/blob/45501458b367f466653be1cc62fcf0bf41edab56/Resources/EDA3.PNG)
+<br/>
 ![](https://github.com/microsoft/AcceleratedML/blob/45501458b367f466653be1cc62fcf0bf41edab56/Resources/EDA4.PNG)
