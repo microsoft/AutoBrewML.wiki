@@ -6,14 +6,14 @@ Responsible AI Guidelines suggest the best way to build fairness, interpretabili
 ![](https://github.com/microsoft/AcceleratedML/blob/534985007b932e38985d9c44e5de951a3cfe1768/Resources/ResponsibleAI_Explained.png)
 
 1. **Error Analysis:**
-bq. Error analysis is a fairly very important steps in the whole ML lifecycle, this helps in identifying the behaviour of model and also correct it as needed at different level.
-bq. Error could be because of many reason, let's start with input
+<br/>Error analysis is a fairly very important steps in the whole ML lifecycle, this helps in identifying the behaviour of model and also correct it as needed at different level.
+Error could be because of many reason, let's start with input
 
-bq. **Input/Data:** Accelerated framework, helps to identify if there is any error associated with data by checking 
-bq. * Missing data
-bq. * Ensuring appropriate train and test split
-bq. * Augmenting data
-bq. <br/>
+**Input/Data:** Accelerated framework, helps to identify if there is any error associated with data by checking 
+* Missing data
+* Ensuring appropriate train and test split
+* Augmenting data
+
 **Feature Selection:**
 Another level of error may occur because of inappropriate feature selection or data leak
 * Accelerated ML aims to determine data leak by applying different framework which are common in practice (Yet to be implemented)
