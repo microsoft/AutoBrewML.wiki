@@ -22,7 +22,7 @@ Another level of error may occur because of inappropriate feature selection or d
 * Accelerated ML also aims to determine model drift which is basically change in the data distribution of train and test on production, which may result into wrong prediction (yet to be implemented)
 
 **Others:**
-<br/>Other area where the model could go wrong would be performance metric, basically which performance metric is good for what scenario, e.g. if we have imbalance data then simple accuracy as performance metric might not be good as this might favor the dominant class if our model is simply predicting dominant class as class label.
+Other area where the model could go wrong would be performance metric, basically which performance metric is good for what scenario, e.g. if we have imbalance data then simple accuracy as performance metric might not be good as this might favor the dominant class if our model is simply predicting dominant class as class label.
 
 Also Accelerated ML, aims to compare baseline model with new model to determine if the new model is better than base model or not. (yet to be implemented)
 
