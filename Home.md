@@ -40,6 +40,7 @@ The AcceleratedML framework tries to solve this problem at scale as well as simp
     4. Identify & Remove Biasness in data
     5. SmartNoise to maintain PII data secrecy
 8.	[Telemetry & DevOps Integration for Pipelining](https://github.com/microsoft/AcceleratedML/wiki/Telemetry-&-DevOps-Integration-for-Pipelining)
-9.      [Sample Runs](https://github.com/microsoft/AcceleratedML/wiki/Sample-Runs)
+9.	[Sample Runs](https://github.com/microsoft/AcceleratedML/wiki/Sample-Runs)
+
 
 ![](https://github.com/microsoft/AcceleratedML/blob/534985007b932e38985d9c44e5de951a3cfe1768/Resources/Pipeline.png)
