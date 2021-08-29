@@ -4,5 +4,6 @@ You can view sample runs of notebooks for Regression/Classification/Time-Series 
 2. [WHO Life Expectancy Pred](https://colab.research.google.com/drive/1DCFEwEjo7itrO7h_3RfnkadhpPJJNR1J?usp=sharing)
 ## Classification
 ## Time-Series Forecasting
+1. [Covid-19 India Cases Pred](https://nbviewer.jupyter.org/github/microsoft/AcceleratedML/blob/d6d8dbded4079da74120e2f94cfb002229ba4b04/SampleTimeSeries/Trigger_Final(Covid%20India).ipynb)
 
 <br/>*[***How to render ipynb notebooks?](https://stackoverflow.com/questions/48481290/a-simple-way-to-view-ipython-notebook)*
