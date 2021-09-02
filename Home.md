@@ -4,14 +4,14 @@ Copyright (c) Microsoft Corporation
 # Introduction
 Traditional machine learning model development is resource-intensive, requiring significant domain/statistical knowledge and time to produce and compare dozens of models. 
 With automated machine learning, the time it takes to get production-ready ML models with great ease and efficiency highly accelerates. However, the Automated Machine Learning does not yet provide much in terms of data preparation and feature engineering. 
-The AcceleratedML framework tries to solve this problem at scale as well as simplifies the overall process for the user. It leverages the Azure Automated ML coupled with components like Data Profiler, Data Sampler, Data Cleanser, Anomaly Detector which ensures quality data as a critical pre-step for building the ML model. This is powered with Telemetry, DevOps and Power BI integration, thus providing the users with a one-stop shop solution to productionize any ML model. The framework aims at ‘Democratizing’ AI all the while maintaining the vision of ‘Responsible’ AI.
+The Auto Brew ML framework tries to solve this problem at scale as well as simplifies the overall process for the user. It leverages the Azure Automated ML coupled with components like Data Profiler, Data Sampler, Data Cleanser, Anomaly Detector which ensures quality data as a critical pre-step for building the ML model. This is powered with Telemetry, DevOps and Power BI integration, thus providing the users with a one-stop shop solution to productionize any ML model. The framework aims at ‘Democratizing’ AI all the while maintaining the vision of ‘Responsible’ AI.
 
 > - [WiKi](https://github.com/microsoft/AcceleratedML/blob/534985007b932e38985d9c44e5de951a3cfe1768/Resources/AcceleratedML.pptx)
 
 # Getting Started
 ## Prerequisites 
    1. Azure Databricks 
-   2. Auto Tune Model Notebooks **(Master, Trigger notebooks)**
+   2. Auto Brew ML Notebooks **(Master, Trigger notebooks)**
    3. Azure ML Services workspace 
    4. Python cluster in Databricks with configurations as mentioned in Installations link above (PyPi library azureml-sdk[automl],azureml-opendatasets, azureml-widgets in cluster) 
    5. For sample to be used in notebook- [Real Estate Data](http://archive.ics.uci.edu/ml/datasets/Real+estate+valuation+data+set![image](https://user-images.githubusercontent.com/52777362/128715027-7d636c8c-7e9e-4e9d-a4a3-12284079f76e.png) 
