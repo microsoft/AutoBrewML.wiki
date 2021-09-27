@@ -32,3 +32,6 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 <br/>In-text categorization, the system is fed a pre-built set of text examples and their relevant categories. The machine learning algorithm learns how each text is categorized and creates rules for itself. When new text is presented, it applies these rules to categorize the new text into further categories.
 
 <br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextClassification.PNG" width="500" height="300">
+
+<br/>**To refer to the working samples please visit-**
+[Twitter & Blog Post Analysis using AutoBrewML Text Analytics Tools](https://github.com/microsoft/AutoBrewML/tree/main/Notebooks/Text%20Analytics)
