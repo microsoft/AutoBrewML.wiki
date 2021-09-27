@@ -35,3 +35,7 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 
 <br/>**To refer to the working samples please visit-**
 [Twitter & Blog Post Analysis using AutoBrewML Text Analytics Tools](https://github.com/microsoft/AutoBrewML/tree/main/Notebooks/Text%20Analytics)
+<br/>Datasets used-
+1. [Twitter Dataset](https://github.com/microsoft/AutoBrewML/blob/c8593e6dad5524b097e49b08399b70079dea96b6/Resources/train_tweets.csv)
+2. [blogspot.com Article corpus](http://doxydonkey.blogspot.com/)
+3. [washingtonpost.com Article-The Pentagon](https://colab.research.google.com/drive/18T28ZXQICO0YPl10QSvEIhs6cZ-nQqrZ?usp=sharing)
