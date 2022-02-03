@@ -1,11 +1,25 @@
-Text Analytics empowers businesses with ‘Social Listening’ capabilities. It allows businesses to tune into structured and unstructured data across emails, text messages, emails, and customer reviews to narrow down on positive and negative topics. In the past decade there has been a data boom and the manual approach to text analytics is proven to be ineffective and unproductive. our framework covers the Top 3 charachteristics of Text Analytics-
+Text Analytics empowers businesses with ‘Social Listening’ capabilities. It allows businesses to tune into structured and unstructured data across emails, text messages, emails, and customer reviews to narrow down on positive and negative topics. In the past decade there has been a data boom and the manual approach to text analytics is proven to be ineffective and unproductive. our framework covers the Top 3 characteristics of Text Analytics-
 <br/>
 
-0. **Text Featurisation/ Transformation:**
-<br/>Basic feature extraction from text like get word count, lexon count, average word length, special charachters count,upper case words count etc. These add information about text, type of text, patterns in text and any special charachteristics in text. 
-<br/><br/>We also need to perform some standardisation operations on the raw text to be made machine readable as well as uniform accros, like converting text to uniform lower case, removing punctuations, stop words (or commonly occurring English words is/a/am/are/the) removal (add no extra information to text data), most frequent words appearing throughout corpus removal (as their presence will not of any use in classification of our text data), rare Words removal (Because they’re so rare, the association between them and other words is dominated by noise), spelling correction (this also will help us in reducing multiple copies of same words and treating them differently), stemming (removal of suffices, like “ing”, “ly”, “s” etc to get the base word out of different forms of the same word) or Lemmatization (It is a more effective option than stemming because it converts the word into its root word, rather than just stripping the suffices), Sentiment Analysis to identify the polarity and subjectivity of each etc.
+**0. Text Featurisation/ Transformation:**
+<br/><br/>Basic feature extraction from text that add information about text, type of text, patterns in text and any special characteristics in text like -
+ *  Get word count
+ *  Lexon (alphabet/number/special charachter) count
+ *  Average word length
+ *  Special characters count
+ *  Upper case words count 
 
-1. **Text Summarisation:** 
+<br/>We also need to perform some standardization operations on the raw text to be made machine readable as well as uniform across, like -
+* Converting text to uniform lower case
+* Removing punctuations
+* Stop words (or commonly occurring English words is/a/am/are/the) removal (add no extra information to text data)
+* Most frequent words appearing throughout corpus removal (as their presence will not of any use in classification of our text data)
+* Rare Words removal (Because they’re so rare, the association between them and other words is dominated by noise)
+* Spelling correction (this also will help us in reducing multiple copies of same words and treating them differently)
+* Stemming (removal of suffices, like “ing”, “ly”, “s” etc to get the base word out of different forms of the same word) or Lemmatization (It is a more effective option than stemming because it converts the word into its root word, rather than just stripping the suffices)
+* Sentiment Analysis to identify the polarity and subjectivity of each etc.
+
+**1. Text Summarisation:** 
 <br/>Text summarization is the process of creating a short, coherent, and fluent summary of a longer text document and involves the outlining of the text's major points. Auto Summarise Text- Extract some important sentences from the whole text and combine them together to form the abstract. 
 
 <br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummarisation.png" width="500" height="300">
@@ -14,7 +28,7 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 <br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummary2.png" width="400" height="200">
 <br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummary3.png" width="400" height="200">
 
-2. **Text Similarity:** 
+**2. Text Similarity:** 
 <br/>Text similarity has to determine how 'close' two pieces of text are both in surface closeness (lexical similarity) and meaning (semantic similarity).
 <br/>Get cosine similarity between two texts-
 <br/><br/>**Step1. Convert the text into vector of numbers (Using TF-IDF scores)**
@@ -28,7 +42,7 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 
 ![](https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSimilarity.png)
 
-3. **Text Classification:** 
+**3. Text Classification:** 
 <br/>In-text categorization, the system is fed a pre-built set of text examples and their relevant categories. The machine learning algorithm learns how each text is categorized and creates rules for itself. When new text is presented, it applies these rules to categorize the new text into further categories.
 
 <br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextClassification.PNG" width="500" height="300">
