@@ -21,7 +21,7 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 * Sentiment Analysis to identify the polarity and subjectivity of each 
 
 **1. Text Similarity:** 
-<br/>Text similarity has to determine how 'close' two pieces of text are both in surface closeness (lexical similarity) and meaning (semantic similarity). 
+<br/><br/>Text similarity has to determine how 'close' two pieces of text are both in surface closeness (lexical similarity) and meaning (semantic similarity). 
 <br/>
 * Term Frequency-inverse document frequency (TF-idf): this looks at words that appear in both pieces of text, and scores them based on how often they appear. It is a useful tool if you expect the same words to appear in both pieces of text, but some words are more important that others.
 * Semantic similarity: this scores words based on how similar they are, even if they are not exact matches. It borrows techniques from Natural Language Processing (NLP), such as word embeddings. This is useful if the word overlap between texts is limited, such as if you need ‘fruit and vegetables’ to relate to ‘tomatoes’. GloVe, coined from Global Vectors, is a model for distributed word representation. The model is an unsupervised learning algorithm for obtaining vector representations for words. This is achieved by mapping words into a meaningful space where the distance between words is related to semantic similarity.
@@ -39,7 +39,7 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 ![](https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSimilarity.png)
 
 **2. Text Summarisation:** 
-<br/>Text summarization is the process of creating a short, coherent, and fluent summary of a longer text document and involves the outlining of the text's major points. Auto Summarise Text- Extract some important sentences from the whole text and combine them together to form the abstract. 
+<br/><br/>Text summarization is the process of creating a short, coherent, and fluent summary of a longer text document and involves the outlining of the text's major points. Auto Summarise Text- Extract some important sentences from the whole text and combine them together to form the abstract. 
 
 <br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummarisation.png" width="500" height="300">
 <br/>The Word importance and Sentence significance are measured as shown below-
@@ -48,7 +48,7 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 <br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummary3.png" width="400" height="200">
 
 **3. Text Classification:** 
-<br/>In-text categorization, the system is fed a pre-built set of text examples and their relevant categories. The machine learning algorithm learns how each text is categorized and creates rules for itself. When new text is presented, it applies these rules to categorize the new text into further categories.
+<br/><br/>In-text categorization, the system is fed a pre-built set of text examples and their relevant categories. The machine learning algorithm learns how each text is categorized and creates rules for itself. When new text is presented, it applies these rules to categorize the new text into further categories.
 
 <br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextClassification.PNG" width="500" height="300">
 
