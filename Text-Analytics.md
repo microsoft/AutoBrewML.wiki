@@ -44,8 +44,8 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 <img src="https://github.com/microsoft/AutoBrewML/blob/4865a02797ccb7c04a753b49b2d19b2aee0736be/Resources/wordpaths.png" width="800" height="300">
 
 
-**2. Text Summarisation:** 
-<br/><br/>Text summarization is the process of creating a short, coherent, and fluent summary of a longer text document and involves the outlining of the text's major points. Auto Summarise Text- Extract some important sentences from the whole text and combine them together to form the abstract. 
+**2. Text Summarization:** 
+<br/><br/>Text summarization is the process of creating a short, coherent, and fluent summary of a longer text document and involves the outlining of the text's major points. Auto Summarize Text- Extract some important sentences from the whole text and combine them together to form the abstract. 
 
 <br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummarisation.png" width="500" height="300">
 <br/>The Word importance and Sentence significance are measured as shown below-
@@ -55,6 +55,14 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 
 **3. Text Classification:** 
 <br/><br/>In-text categorization, the system is fed a pre-built set of text examples and their relevant categories. The machine learning algorithm learns how each text is categorized and creates rules for itself. When new text is presented, it applies these rules to categorize the new text into further categories.
+<br/> Steps-
+* Collect all articles which are to be bucketize into n clusters
+* Vectorize the articles using TF-IDF Vectorizer, 'Bag of Words' Model (A bag of words is a representation of text that describes the occurrence of words within a document. We just keep track of word counts and disregard the grammatical details and the word order)
+* Use the transformed vectors to cluster using K-Means Cluster
+* To validate if the clustering has bagged similar articles together, get the most important words out of the same cluster articles (use terms other than stop-words to get term frequency). these words should point to a common central theme. i.e. articles of a clusters run across a common theme as judged via their keywords.
+* Train a K-Nearest Neighbor model with all the articles and their cluster label
+* Get the article you want to classify, vectorize it
+* use the KNN model to predict the Label class
 
 <br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextClassification.PNG" width="500" height="300">
 
