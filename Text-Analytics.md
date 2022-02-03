@@ -140,7 +140,7 @@ def summarize(text, n):
 <br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextClassification.PNG" width="500" height="300">
 
 <br/>**To refer to the working samples please visit-**
-[Twitter & Blog Post Analysis using AutoBrewML Text Analytics Tools](https://github.com/microsoft/AutoBrewML/blob/4865a02797ccb7c04a753b49b2d19b2aee0736be/Notebooks/Text%20Analytics/TextAnalytics.zip)
+<br/>[Twitter & Blog Post Analysis using AutoBrewML Text Analytics Tools](https://github.com/microsoft/AutoBrewML/blob/4865a02797ccb7c04a753b49b2d19b2aee0736be/Notebooks/Text%20Analytics/TextAnalytics.zip)
 <br/>Datasets used-
 1. [Twitter Dataset](https://github.com/microsoft/AutoBrewML/blob/c8593e6dad5524b097e49b08399b70079dea96b6/Resources/train_tweets.csv)
 2. [blogspot.com Article corpus](http://doxydonkey.blogspot.com/)
