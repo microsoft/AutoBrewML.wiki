@@ -62,7 +62,7 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 * To validate if the clustering has bagged similar articles together, get the most important words out of the same cluster articles (use terms other than stop-words to get term frequency). these words should point to a common central theme. i.e. articles of a clusters run across a common theme as judged via their keywords.
 * Train a K-Nearest Neighbor model with all the articles and their cluster label
 * Get the article you want to classify, vectorize it
-* use the KNN model to predict the Label class
+* Use the KNN model to predict the Label class
 
 <br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextClassification.PNG" width="500" height="300">
 
