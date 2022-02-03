@@ -17,7 +17,8 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 * Rare Words removal (Because they’re so rare, the association between them and other words is dominated by noise)
 * Spelling correction (this also will help us in reducing multiple copies of same words and treating them differently)
 * Stemming (removal of suffices, like “ing”, “ly”, “s” etc to get the base word out of different forms of the same word) or Lemmatization (It is a more effective option than stemming because it converts the word into its root word, rather than just stripping the suffices)
-* Sentiment Analysis to identify the polarity and subjectivity of each etc.
+* Most frequent N-Grams search (contiguous sequence of n items from a given sample of text)
+* Sentiment Analysis to identify the polarity and subjectivity of each 
 
 **1. Text Summarisation:** 
 <br/>Text summarization is the process of creating a short, coherent, and fluent summary of a longer text document and involves the outlining of the text's major points. Auto Summarise Text- Extract some important sentences from the whole text and combine them together to form the abstract. 
