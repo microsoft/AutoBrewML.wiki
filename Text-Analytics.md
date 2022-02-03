@@ -41,7 +41,7 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 * **Semantic similarity:**
 <br/> this scores words based on how similar they are, even if they are not exact matches. It borrows techniques from Natural Language Processing (NLP), such as word embeddings. This is useful if the word overlap between texts is limited, such as if you need ‘fruit and vegetables’ to relate to ‘tomatoes’. GloVe, coined from Global Vectors, is a model for distributed word representation. The model is an unsupervised learning algorithm for obtaining vector representations for words. This is achieved by mapping words into a meaningful space where the distance between words is related to semantic similarity.
 
-<img src="https://github.com/microsoft/AutoBrewML/blob/4865a02797ccb7c04a753b49b2d19b2aee0736be/Resources/wordpaths.png" width="500" height="300">
+<img src="https://github.com/microsoft/AutoBrewML/blob/4865a02797ccb7c04a753b49b2d19b2aee0736be/Resources/wordpaths.png" width="800" height="300">
 
 
 **2. Text Summarisation:** 
