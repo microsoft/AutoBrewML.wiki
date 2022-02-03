@@ -36,6 +36,24 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 <br/>      a)cos_sim(vectA,vectB)=dot product=(xa.xb + ya.yb + za.zb)/[(sqrt(xa.xa + ya.ya + za.za)).(sqrt(xb.xb + yb.yb + zb.zb))]
 <br/>      where vectA=(xa,ya,za) ; vectB=(xb,yb,zb)
 
+```python
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics.pairwise import linear_kernel
+
+search_terms = 'fruit and vegetables'
+documents = ['cars drive on the road', 'tomatoes are actually fruit']
+
+doc_vectors = TfidfVectorizer().fit_transform([search_terms] + documents)
+
+cosine_similarities = linear_kernel(doc_vectors[0:1], doc_vectors).flatten()
+document_scores = [item.item() for item in cosine_similarities[1:]]
+# >>[0.0, 0.190]
+
+# Here, we create the model and ‘fit’ using the text corpus. 
+# TfidfVectorizer handles the pre-processing using its default tokenizer — this converts strings into lists of single word ‘tokens’. It produces a sparse matrix of document vectors containing the term frequencies.
+# We then take the dot product (linear kernel) of the first vector (that contains the search terms) with the documents to determine the similarity. We have to ignore the first similarity result ([1:]) as that is comparing the search terms to themselves.
+
+```
 ![](https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSimilarity.png)
 
 * **Semantic similarity:**
@@ -43,6 +61,32 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 
 <img src="https://github.com/microsoft/AutoBrewML/blob/4865a02797ccb7c04a753b49b2d19b2aee0736be/Resources/wordpaths.png" width="800" height="300">
 
+```python
+from scipy import spatial
+import gensim.downloader as api
+model = api.load("glove-wiki-gigaword-50") #choose from multiple models https://github.com/RaRe-Technologies/gensim-data
+
+s0 = 'Mark zuckerberg owns the facebook company'
+s1 = 'Facebook company ceo is mark zuckerberg'
+s2 = 'Microsoft is owned by Bill gates'
+s3 = 'How to learn japanese'
+
+def preprocess(s):
+    return [i.lower() for i in s.split()]
+
+def get_vector(s):
+    return np.sum(np.array([model[i] for i in preprocess(s)]), axis=0)
+
+#Semantic similarity scores
+print('s0 vs s1 ->',1 - spatial.distance.cosine(get_vector(s0), get_vector(s1)))
+print('s0 vs s2 ->', 1 - spatial.distance.cosine(get_vector(s0), get_vector(s2)))
+print('s0 vs s3 ->', 1 - spatial.distance.cosine(get_vector(s0), get_vector(s3)))
+
+#>>s0 vs s1 -> 0.965923011302948
+#>>s0 vs s2 -> 0.8659112453460693
+#>>s0 vs s3 -> 0.5877998471260071
+
+```
 
 **2. Text Summarization:** 
 <br/><br/>Text summarization is the process of creating a short, coherent, and fluent summary of a longer text document and involves the outlining of the text's major points. Auto Summarize Text- Extract some important sentences from the whole text and combine them together to form the abstract. 
@@ -52,6 +96,35 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 <br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummary1.png" width="400" height="200">
 <br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummary2.png" width="400" height="200">
 <br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummary3.png" width="400" height="200">
+
+```python
+def summarize(text, n):
+    sents = sent_tokenize(text)
+    
+    assert n <= len(sents) #Check if the sentences list have atleast n sentences
+    word_sent = word_tokenize(text.lower())
+    _stopwords = set(stopwords.words('english') + list(punctuation))
+    
+    word_sent=[word for word in word_sent if word not in _stopwords]
+    freq = FreqDist(word_sent)
+    
+    
+    ranking = defaultdict(int)
+    
+    for i,sent in enumerate(sents):
+        for w in word_tokenize(sent.lower()):
+            if w in freq:
+                ranking[i] += freq[w]
+             
+        
+    sents_idx = nlargest(n, ranking, key=ranking.get)
+    summary_1= [sents[j] for j in sorted(sents_idx)]
+    summary=""
+    for i in range(len(summary_1)):
+      summary=summary + summary_1[i]
+    return summary
+
+```
 
 **3. Text Classification:** 
 <br/><br/>In-text categorization, the system is fed a pre-built set of text examples and their relevant categories. The machine learning algorithm learns how each text is categorized and creates rules for itself. When new text is presented, it applies these rules to categorize the new text into further categories.
