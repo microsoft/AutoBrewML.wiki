@@ -1,7 +1,7 @@
 Text Analytics empowers businesses with ‘Social Listening’ capabilities. It allows businesses to tune into structured and unstructured data across emails, text messages, emails, and customer reviews to narrow down on positive and negative topics. In the past decade there has been a data boom and the manual approach to text analytics is proven to be ineffective and unproductive. our framework covers the Top 3 characteristics of Text Analytics-
 <br/>
 
-**0. Text Featurisation/ Transformation:**
+## Text Featurisation/ Transformation: ## 
 <br/><br/>Basic feature extraction from text that add information about text, type of text, patterns in text and any special characteristics in text like -
  *  Get word count
  *  Lexon (alphabet/number/special charachter) count
@@ -20,7 +20,7 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 * Most frequent N-Grams search (contiguous sequence of n items from a given sample of text)
 * Sentiment Analysis to identify the polarity and subjectivity of each 
 
-**1. Text Similarity:** 
+## Text Similarity: ## 
 <br/><br/>Text similarity has to determine how 'close' two pieces of text are both in surface closeness (lexical similarity) and meaning (semantic similarity). 
 <br/>
 * **Term Frequency-inverse document frequency (TF-idf):**
@@ -88,7 +88,7 @@ print('s0 vs s3 ->', 1 - spatial.distance.cosine(get_vector(s0), get_vector(s3))
 
 ```
 
-**2. Text Summarization:** 
+## Text Summarization: ## 
 <br/><br/>Text summarization is the process of creating a short, coherent, and fluent summary of a longer text document and involves the outlining of the text's major points. Auto Summarize Text- Extract some important sentences from the whole text and combine them together to form the abstract. 
 
 <br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummarisation.png" width="500" height="300">
@@ -126,7 +126,7 @@ def summarize(text, n):
 
 ```
 
-**3. Text Classification:** 
+## Text Classification: ##  
 <br/><br/>In-text categorization, the system is fed a pre-built set of text examples and their relevant categories. The machine learning algorithm learns how each text is categorized and creates rules for itself. When new text is presented, it applies these rules to categorize the new text into further categories.
 <br/> Steps-
 * Collect all articles which are to be bucketize into n clusters
