@@ -20,16 +20,7 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 * Most frequent N-Grams search (contiguous sequence of n items from a given sample of text)
 * Sentiment Analysis to identify the polarity and subjectivity of each 
 
-**1. Text Summarisation:** 
-<br/>Text summarization is the process of creating a short, coherent, and fluent summary of a longer text document and involves the outlining of the text's major points. Auto Summarise Text- Extract some important sentences from the whole text and combine them together to form the abstract. 
-
-<br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummarisation.png" width="500" height="300">
-<br/>The Word importance and Sentence significance are measured as shown below-
-<br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummary1.png" width="400" height="200">
-<br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummary2.png" width="400" height="200">
-<br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummary3.png" width="400" height="200">
-
-**2. Text Similarity:** 
+**1. Text Similarity:** 
 <br/>Text similarity has to determine how 'close' two pieces of text are both in surface closeness (lexical similarity) and meaning (semantic similarity).
 <br/>Get cosine similarity between two texts-
 <br/><br/>**Step1. Convert the text into vector of numbers (Using TF-IDF scores)**
@@ -42,6 +33,15 @@ Text Analytics empowers businesses with ‘Social Listening’ capabilities. It 
 <br/>      where vectA=(xa,ya,za) ; vectB=(xb,yb,zb)
 
 ![](https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSimilarity.png)
+
+**2. Text Summarisation:** 
+<br/>Text summarization is the process of creating a short, coherent, and fluent summary of a longer text document and involves the outlining of the text's major points. Auto Summarise Text- Extract some important sentences from the whole text and combine them together to form the abstract. 
+
+<br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummarisation.png" width="500" height="300">
+<br/>The Word importance and Sentence significance are measured as shown below-
+<br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummary1.png" width="400" height="200">
+<br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummary2.png" width="400" height="200">
+<br/><img src="https://github.com/microsoft/AutoBrewML/blob/8abcab6c24fc055c1e03f1e5db5fc2a1f766e305/Resources/TextSummary3.png" width="400" height="200">
 
 **3. Text Classification:** 
 <br/>In-text categorization, the system is fed a pre-built set of text examples and their relevant categories. The machine learning algorithm learns how each text is categorized and creates rules for itself. When new text is presented, it applies these rules to categorize the new text into further categories.
